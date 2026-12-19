@@ -139,5 +139,10 @@
                 "PKSA-y19g-qzpp-y38g": "GHSA-xvw9-jpc5-m6cj on webonyx/graphql-php: Fixed in se7enxweb/graphql-php 14.11.12, which backports the upstream fix of 15.53.2 to the 14.11 line it replaces webonyx/graphql-php with (KnownDirectives and KnownArgumentNamesOnDirectives look up directive locations and arguments in constant time)."
             }
         }
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-main": "1.0.x-dev"
+        }
     }
 }
