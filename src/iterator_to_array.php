@@ -16,8 +16,10 @@ if (!function_exists(__NAMESPACE__ . '\\iterator_to_array')) {
      *
      * @return ($preserve_keys is true ? array<T> : list<T>)
      */
-    function iterator_to_array(iterable $iterator, bool $preserve_keys = true): array
-    {
+    function iterator_to_array(
+        iterable $iterator,
+        bool $preserve_keys = true
+    ): array {
         if (\PHP_VERSION_ID >= 8_02_00) {
             /** @var \Traversable<T> $iterator */
             return \iterator_to_array($iterator, $preserve_keys);
