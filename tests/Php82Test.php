@@ -9,8 +9,9 @@ declare(strict_types=1);
 namespace Ibexa\Tests\PolyfillPhp82;
 
 use Generator;
-use function Ibexa\PolyfillPhp82\iterator_to_array;
 use PHPUnit\Framework\TestCase;
+
+use function Ibexa\PolyfillPhp82\iterator_to_array;
 
 final class Php82Test extends TestCase
 {
@@ -20,8 +21,11 @@ final class Php82Test extends TestCase
      * @param iterable<mixed> $iterator
      * @param array<mixed> $expected
      */
-    public function testIteratorToArray(iterable $iterator, bool $preserveKeys, array $expected): void
-    {
+    public function testIteratorToArray(
+        iterable $iterator,
+        bool $preserveKeys,
+        array $expected
+    ): void {
         self::assertSame($expected, iterator_to_array($iterator, $preserveKeys));
     }
 
@@ -51,7 +55,7 @@ final class Php82Test extends TestCase
     /**
      * @param array<mixed> $items
      *
-     * @return \Generator<mixed>
+     * @return Generator<mixed>
      */
     private static function generate(array $items): Generator
     {
