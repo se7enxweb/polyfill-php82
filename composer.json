@@ -1,7 +1,7 @@
 {
     "name": "se7enxweb/polyfill-php82",
     "type": "library",
-    "license": "(GPL-2.0-only or proprietary)",
+    "license": "GPL-2.0-or-later",
     "require": {
         "php": ">=7.4 <8.8"
     },
